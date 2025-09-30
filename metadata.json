@@ -1,0 +1,5 @@
+{
+  "name": "Tiện Ích Ngân Hàng",
+  "description": "Một ứng dụng web tiếng Việt cung cấp hai chức năng chính: 'Lịch Trả Nợ' và 'Máy Tính Lãi Vay Đơn Lẻ'. Ứng dụng giúp người dùng tính toán, lập kế hoạch và phân tích các khoản vay một cách dễ dàng và trực quan.",
+  "requestFramePermissions": []
+}
